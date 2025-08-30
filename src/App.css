@@ -1,0 +1,39 @@
+
+.parallax-section {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  background: #111;
+  overflow: hidden;
+}
+
+.animelayer {
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+
+#img1 { background-image: url("https://i.ytimg.com/vi/jeSPvDI-IJw/maxresdefault.jpg"); }
+
+
+.parallax-text {
+  text-align: center;
+  font-size: 50px;
+  color: white;
+  padding-top: 40vh;
+}
+
+
+.slider-section {
+  width: 100%;
+  max-width: 900px;
+  margin: 50px auto;
+}
+
+.each-slide img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
